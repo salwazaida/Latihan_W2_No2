@@ -1,0 +1,9 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "workbench.iconTheme": "vscode-icons",
+    "java.project.sourcePaths": [
+        "testJAR/src",
+        "src",
+        ""
+    ],
+}
